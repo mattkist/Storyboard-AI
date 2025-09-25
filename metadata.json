@@ -1,0 +1,5 @@
+{
+  "name": "Storyboard AI",
+  "description": "An application that transforms a children's story script into a visual storyboard by generating an image for each paragraph, maintaining character consistency throughout the narrative.",
+  "requestFramePermissions": []
+}
